@@ -3,10 +3,14 @@
   "version": "0.0.0",
   "scripts": {
     "ng": "ng",
+    "prestart": "node scripts/set-env.js",
     "start": "ng serve --proxy-config proxy.config.json",
+    "prebuild": "node scripts/set-env.js",
     "build": "ng build",
+    "pretest": "node scripts/set-env.js",
     "test": "ng test",
     "lint": "ng lint",
+    "pree2e": "node scripts/set-env.js",
     "e2e": "ng e2e"
    
     
